@@ -15,16 +15,49 @@ namespace _3DstarMap
         public double Z { get; set; }
         public double Magnitude { get; set; }
         public string Spect { get; set; }
-
+        /// <summary>
+        /// Represents a star with its properties.
+        /// </summary>
         public Star()
         {
+            /// <summary>
+            /// Unique identifier for the star.
+            /// </summary>
             Id = 0;
+
+            /// <summary>
+            /// Name of the star.
+            /// </summary>
             Name = "";
+
+            /// <summary>
+            /// Distance from Earth to the star in astronomical units (AU).
+            /// </summary>
             Distance = 0.0;
+
+            /// <summary>
+            /// X-coordinate of the star's position in space.
+            /// </summary>
             X = 0.0;
+
+            /// <summary>
+            /// Y-coordinate of the star's position in space.
+            /// </summary>
             Y = 0.0;
+
+            /// <summary>
+            /// Z-coordinate of the star's position in space.
+            /// </summary>
             Z = 0.0;
+
+            /// <summary>
+            /// Apparent magnitude of the star, which is a measure of its brightness.
+            /// </summary>
             Magnitude = 0.0;
+
+            /// <summary>
+            /// Spectral type of the star (e.g., O, B, A, F, G, K, M).
+            /// </summary>
             Spect = "";
         }
 
